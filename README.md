@@ -1,5 +1,7 @@
 # AntraLens — Peptic Ulcer Detection from Endoscopic Images
 
+**Live app:** https://antralens.vercel.app · **API:** https://antralens-api.onrender.com ([health](https://antralens-api.onrender.com/health))
+
 **Deep-learning ensemble (ResNet50 + VGG16 + EfficientNetV2B2) that classifies gastroscopy frames as _normal_ or _abnormal_ (peptic-ulcer-bearing mucosa), served as an explainable, safety-gated web application.**
 
 B.Tech CSE Major Project · C. V. Raman Global University, Bhubaneswar · Guide: Dr. Sukant Kishoro Bisoy
