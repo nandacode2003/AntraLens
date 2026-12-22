@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: antralens-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r dashboard-api/requirements-prod.txt && python -c "from pathlib import Path; from ml.engine import ensure_onnx; print(ensure_onnx(Path('artifacts/onnx')))"
+    startCommand: cd dashboard-api && uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: MALLOC_ARENA_MAX
+        value: "2"
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: ALLOWED_ORIGINS
+        sync: false

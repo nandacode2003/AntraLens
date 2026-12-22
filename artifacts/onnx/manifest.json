@@ -1,0 +1,40 @@
+{
+  "chunk_bytes": 25165824,
+  "files": {
+    "densenet121.onnx": {
+      "sha256": "b635ca4f1df1e9e09823410e9704844227ca44b0564b75194c1369e061e3a417",
+      "bytes": 27894653,
+      "parts": [
+        "densenet121.onnx.part00",
+        "densenet121.onnx.part01"
+      ]
+    },
+    "efficientnetv2b2.onnx": {
+      "sha256": "aaafc4b279126da21a3ef39df684a2ffadd6b126edad5c9b1f120621861f6b72",
+      "bytes": 34824354,
+      "parts": [
+        "efficientnetv2b2.onnx.part00",
+        "efficientnetv2b2.onnx.part01"
+      ]
+    },
+    "resnet50.onnx": {
+      "sha256": "ff6aec9a5a5994c6ca47c69cc3bc53eea03a36099903a96f47f3bfc18181089b",
+      "bytes": 93956261,
+      "parts": [
+        "resnet50.onnx.part00",
+        "resnet50.onnx.part01",
+        "resnet50.onnx.part02",
+        "resnet50.onnx.part03"
+      ]
+    },
+    "vgg16.onnx": {
+      "sha256": "1ffa3da4ca8609431a0c3c56f9f8c0abaec837b7365e4bcd7dc4aabe003f9cc7",
+      "bytes": 58866616,
+      "parts": [
+        "vgg16.onnx.part00",
+        "vgg16.onnx.part01",
+        "vgg16.onnx.part02"
+      ]
+    }
+  }
+}

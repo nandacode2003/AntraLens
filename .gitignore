@@ -1,0 +1,32 @@
+# Dataset (download separately – see README)
+data/
+*.zip
+
+# Training scratch (feature caches, keras checkpoints)
+ml/_work/
+
+# Re-assembled ONNX models (the committed source of truth is artifacts/onnx/parts/ + manifest.json)
+artifacts/onnx/*.onnx
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Node
+node_modules/
+dashboard/dist/
+
+# Legacy experiment weights
+*.pt
+*.pth
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Secrets
+.env

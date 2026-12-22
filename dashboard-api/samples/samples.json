@@ -1,0 +1,100 @@
+{
+  "samples": [
+    {
+      "file": "test_abnormal_01.jpg",
+      "label": "abnormal",
+      "split": "test",
+      "note": "Test split \u00b7 original file ulcer_00150.jpg"
+    },
+    {
+      "file": "test_normal_01.jpg",
+      "label": "normal",
+      "split": "test",
+      "note": "Test split \u00b7 original file pylorus_00211.jpg"
+    },
+    {
+      "file": "test_abnormal_02.jpg",
+      "label": "abnormal",
+      "split": "test",
+      "note": "Test split \u00b7 original file ulcer_00151.jpg"
+    },
+    {
+      "file": "test_normal_02.jpg",
+      "label": "normal",
+      "split": "test",
+      "note": "Test split \u00b7 original file pylorus_00427.jpg"
+    },
+    {
+      "file": "test_abnormal_03.jpg",
+      "label": "abnormal",
+      "split": "test",
+      "note": "Test split \u00b7 original file ulcer_00153.jpg"
+    },
+    {
+      "file": "test_normal_03.jpg",
+      "label": "normal",
+      "split": "test",
+      "note": "Test split \u00b7 original file retroflex-stomach_00609.jpg"
+    },
+    {
+      "file": "test_abnormal_04.jpg",
+      "label": "abnormal",
+      "split": "test",
+      "note": "Test split \u00b7 original file ulcer_00195.jpg"
+    },
+    {
+      "file": "test_normal_04.jpg",
+      "label": "normal",
+      "split": "test",
+      "note": "Test split \u00b7 original file retroflex-stomach_02145.jpg"
+    },
+    {
+      "file": "test_abnormal_05.jpg",
+      "label": "abnormal",
+      "split": "test",
+      "note": "Test split \u00b7 original file ulcer_00197.jpg"
+    },
+    {
+      "file": "test_normal_05.jpg",
+      "label": "normal",
+      "split": "test",
+      "note": "Test split \u00b7 original file z-line_00601.jpg"
+    },
+    {
+      "file": "test_abnormal_06.jpg",
+      "label": "abnormal",
+      "split": "test",
+      "note": "Test split \u00b7 original file ulcer_00610.jpg"
+    },
+    {
+      "file": "test_normal_06.jpg",
+      "label": "normal",
+      "split": "test",
+      "note": "Test split \u00b7 original file z-line_02627.jpg"
+    },
+    {
+      "file": "control_coffee.jpg",
+      "label": "non-endoscopic",
+      "split": "control",
+      "note": "Cup of coffee (scikit-image sample, CC0)"
+    },
+    {
+      "file": "control_cat.jpg",
+      "label": "non-endoscopic",
+      "split": "control",
+      "note": "Cat photo (scikit-image sample, CC0)"
+    },
+    {
+      "file": "control_astronaut.jpg",
+      "label": "non-endoscopic",
+      "split": "control",
+      "note": "Portrait photo (NASA, public domain)"
+    },
+    {
+      "file": "control_rocket.jpg",
+      "label": "non-endoscopic",
+      "split": "control",
+      "note": "Rocket launch (NASA, public domain)"
+    }
+  ]
+}

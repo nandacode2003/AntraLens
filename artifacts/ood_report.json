@@ -1,0 +1,8 @@
+{
+  "endoscopic_accepted_valid": 0.9938271604938271,
+  "endoscopic_accepted_test": 1.0,
+  "negatives_rejected_heldout": 1.0,
+  "negatives_heldout_count": 301,
+  "food_photos_rejected": "29/29",
+  "mahalanobis_threshold": 8.878400884513011
+}
